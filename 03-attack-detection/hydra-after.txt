@@ -1,0 +1,1 @@
+# Hydra v9.6 run at 2026-11-26 07:01:13 on 10.10.111.8 ssh (hydra -L /home/badre/userlist.txt -P /home/badre/passlist-small.txt -t 2 -W 5 -o /home/badre/hydra-after.txt ssh://10.10.111.8)
