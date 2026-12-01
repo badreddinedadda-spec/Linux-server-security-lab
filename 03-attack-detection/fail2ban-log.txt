@@ -1,0 +1,4 @@
+2026-12-01 10:56:33,627 fail2ban.actions        [2070]: NOTICE  [sshd] Flush ticket(s) with nftables
+2026-12-01 11:19:38,700 fail2ban.actions        [2273]: NOTICE  [sshd] Flush ticket(s) with nftables
+2026-12-01 11:22:14,417 fail2ban.actions        [2851]: NOTICE  [sshd] Flush ticket(s) with nftables
+2026-12-01 11:23:21,997 fail2ban.actions        [2922]: NOTICE  [sshd] Ban 10.10.111.5

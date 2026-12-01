@@ -1,0 +1,10 @@
+[sshd]
+enabled = true
+port = ssh
+filter = sshd[mode=aggressive]
+backend = systemd
+maxretry = 3
+findtime = 5m
+bantime = 1h
+ignoreip = 127.0.0.1/8  10.10.111.3
+
